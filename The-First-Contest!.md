@@ -1,0 +1,1 @@
+Our first contest is to make a game (any topic) and you can use any coding language (python ,c ,JS ,etc.) Due May 3rd 2015!
